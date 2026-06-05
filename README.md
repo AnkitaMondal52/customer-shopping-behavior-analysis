@@ -1,5 +1,4 @@
 # customer-shopping-behavior-analysis
-# End-to-End Customer Shopping Analytics
 
 ## Project Summary
 

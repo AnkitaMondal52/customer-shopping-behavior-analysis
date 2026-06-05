@@ -25,7 +25,6 @@ Retail businesses generate large volumes of customer transaction data, but witho
 
 * Python
 * Pandas
-* NumPy
 
 **Database**
 
@@ -36,8 +35,6 @@ Retail businesses generate large volumes of customer transaction data, but witho
 **Visualization**
 
 * Power BI
-* Matplotlib
-* Seaborn
 
 **Development Environment**
 
